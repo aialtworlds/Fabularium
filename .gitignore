@@ -1,0 +1,45 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vs/
+.vscode/
+.idea/
+*.apk
+*.aab
+*.unitypackage
+crashlytics-buildid.txt
+sysinfo.txt
+
+# 3D Game Kit (Unity Technologies, Asset Store): a arte e a iluminação assada
+# não vão para o git (2+ GB e não mudamos nada nelas). Para restaurar o projeto,
+# importe o "3D Game Kit" pelo Package Manager > My Assets e depois faça checkout.
+/Assets/3DGamekit/Art/**
+!/Assets/3DGamekit/Art/Sprites/
+!/Assets/3DGamekit/Art/Sprites/AnimatedSprites/
+!/Assets/3DGamekit/Art/Sprites/AnimatedSprites/Ellen/
+!/Assets/3DGamekit/Art/Sprites/AnimatedSprites/Ellen/CutsceneAnimation/
+!/Assets/3DGamekit/Art/Sprites/AnimatedSprites/Ellen/CutsceneAnimation/**
+/Assets/3DGamekit/Scenes/Data/LightingData/
+/Assets/3DGamekit/Scenes/GamePlay/*/LightingData.asset
+/Assets/3DGamekit/Scenes/GamePlay/*/LightingData.asset.meta
+
+# arquivos soltos de teste
+/fabularium_level1_rodando.jpg
