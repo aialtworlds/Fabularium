@@ -34,6 +34,14 @@ public class CopiarPoseHumanoide : MonoBehaviour
         nCoxaD = destino.GetBoneTransform(HumanBodyBones.RightUpperLeg);
 
         if (esconderMalhasDaOrigem)
+        {
+            // luzes ciano presas no peito e no pescoço da Ellen (o brilho da roupa dela)
+            foreach (var l in GetComponentsInChildren<Light>(true))
+                if (!l.transform.IsChildOf(destino.transform) && l.transform.parent != null
+                    && l.transform.parent.name.StartsWith("Ellen_"))
+                    l.enabled = false;
+        }
+        if (esconderMalhasDaOrigem)
             foreach (var r in GetComponentsInChildren<SkinnedMeshRenderer>(true))
                 if (!r.transform.IsChildOf(destino.transform) && r.name.StartsWith("Ellen"))
                 {
